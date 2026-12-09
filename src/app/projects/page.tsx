@@ -45,8 +45,8 @@ const projects: Project[] = [
   {
     name: "CIMut",
     description: {
-      en: "Cloud Injection Mutator — chaos engineering and mutation testing platform for cloud-native infrastructures. Uses Google Gemini to autonomously plan and apply code mutations on OpenStack and AWS Lambda environments.",
-      pt: "Cloud Injection Mutator — plataforma de chaos engineering e mutation testing para infraestruturas cloud-native. Usa Google Gemini para planejar e aplicar mutações de código de forma autônoma em ambientes OpenStack e AWS Lambda.",
+      en: "Cloud Injection Mutator — chaos engineering and mutation testing platform for cloud-native infrastructures. Uses large language models (LLMs) to autonomously plan and apply code mutations on OpenStack and AWS Lambda environments.",
+      pt: "Cloud Injection Mutator — plataforma de chaos engineering e mutation testing para infraestruturas cloud-native. Usa modelos de linguagem (LLMs) para planejar e aplicar mutações de código de forma autônoma em ambientes OpenStack e AWS Lambda.",
     },
     url: "https://cimut.vercel.app/",
     imageUrl: "/projects/cimut.png",
@@ -64,8 +64,8 @@ const projects: Project[] = [
         <span className="rounded-full bg-[#3776AB] px-2.5 py-0.5 text-sm text-zinc-100 dark:bg-inherit dark:text-zinc-200 dark:ring-1 dark:ring-zinc-500">
           Python 3.12
         </span>
-        <span className="rounded-full bg-gradient-to-r from-[#4285F4] to-[#34A853] px-2.5 py-0.5 text-sm text-zinc-100 dark:bg-none dark:ring-1 dark:ring-zinc-500">
-          Gemini
+        <span className="rounded-full bg-violet-600 px-2.5 py-0.5 text-sm text-zinc-100 dark:bg-inherit dark:text-zinc-200 dark:ring-1 dark:ring-zinc-500">
+          LLMs
         </span>
       </div>
     ),

@@ -19,15 +19,15 @@ function isThemeSetToDark() {
 export default function Header() {
   const path = usePathname();
   const isHome = path === "/";
-  const [isDarkMode, setIsDarkMode] = useState(isThemeSetToDark());
+  // Start with the same value as the server (no localStorage there) and read
+  // the real theme after mounting, otherwise React reports a hydration mismatch.
+  const [isDarkMode, setIsDarkMode] = useState(false);
   const { messages, toggleLanguage, language } = useLanguage();
 
   useEffect(() => {
-    if (isThemeSetToDark()) {
-      document.documentElement.classList.add("dark");
-    } else {
-      document.documentElement.classList.remove("dark");
-    }
+    const dark = isThemeSetToDark();
+    setIsDarkMode(dark);
+    document.documentElement.classList.toggle("dark", dark);
   }, []);
 
   const toggleTheme = () => {

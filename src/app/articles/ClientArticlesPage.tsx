@@ -28,11 +28,15 @@ export default function ClientArticlesPage({ journalArticles }: ClientArticlesPa
                 {article.title[language]}
               </h2>
               <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
-                {article.journal} · {moment(article.date.trim(), "YYYY-MM-DD").format("MMM YYYY")}
+                {[article.journal, moment(article.date.trim(), "YYYY-MM-DD").format("MMM YYYY")]
+                  .filter(Boolean)
+                  .join(" · ")}
               </p>
-              <p className="mt-0.5 text-sm text-zinc-500 dark:text-zinc-400">
-                {article.authors.join(", ")}
-              </p>
+              {article.authors.length > 0 && (
+                <p className="mt-0.5 text-sm text-zinc-500 dark:text-zinc-400">
+                  {article.authors.join(", ")}
+                </p>
+              )}
             </div>
 
             {article.abstract && (
